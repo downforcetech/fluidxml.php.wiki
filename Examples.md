@@ -18,7 +18,7 @@ $book = new FluidXml(['root' => 'book']);                // It created an XML do
 
 $book->setAttribute('type', 'science')                   // It sets an attribute of the root node ('book').
      ->appendChild([ 'title'  => 'The Theory Of Everything',
-                    'author' => 'S. Hawking' ]);        // It creates two nodes, each one with some text inside.
+                     'author' => 'S. Hawking' ]);        // It creates two nodes, each one with some text inside.
 
 echo $book->xml();                                       // Exports the xml document as a string.
 
