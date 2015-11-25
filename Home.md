@@ -5,17 +5,17 @@
 #### Welcome to the FluidXML wiki.
 
 Let's start with a _10 minutes reading_ to **get started**:<br/>
-> #### [Getting Started][gettingstarted]
+#### [Getting Started][gettingstarted]
 
 * * *
 
 More advanced usages are available as **code examples**:<br/>
-> #### [Examples][examples]
+#### [Examples][examples]
 
 
 * * *
 
 If you are really enterprising, look at the **test cases**:<br/>
-> #### [Specs][specs]
+#### [Specs][specs]
 
 * * *
