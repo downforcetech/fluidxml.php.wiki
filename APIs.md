@@ -1,9 +1,3 @@
-The complete API documentation can be generated executing:
-```sh
-./support/tools/gendoc      # Generated under 'documents/api/'.
-```
-
-
 ## Functions
 ```php
 function fluidxml($root?, array $options?);
@@ -81,4 +75,11 @@ __construct($id, $uri, $mode?);
 ->mode();
 
 ->querify($xpath);
+```
+
+- - -
+
+The complete API documentation can be generated executing:
+```sh
+./support/tools/gendoc      # Generated under 'documents/api/'.
 ```
