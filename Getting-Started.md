@@ -1,5 +1,3 @@
-# Getting Started
-
 FluidXML has been designed to give his best creating and manipulating XML documents.
 
 It's quite common to see inside PHP projects the generation of XML documents through<br/>
