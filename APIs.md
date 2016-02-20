@@ -16,7 +16,7 @@ class FluidXml
 
 ::load($file);
 
-::new($root?, array $options?);                     // Alias of __construct(), requires PHP 7.
+::new($root?, array $options?);            // Alias of __construct(), requires PHP 7.
 
 __construct($root?, array $options?);
 
@@ -24,42 +24,42 @@ __construct($root?, array $options?);
 
 ->namespaces();
 
-->__invoke(...$query);
-->query(...$query);
+->__invoke(...$query);                     // Concise syntax.
+->query(...$query);                        // Extended syntax.
 
-->add($child, ...$optionals);
-->addChild($child, ...$optionals);
+->add($child, ...$optionals);              // Concise.
+->addChild($child, ...$optionals);         // Extended.
 
-->prepend($sibling, ...$optionals);
-->prependSibling($sibling, ...$optionals);
+->prepend($sibling, ...$optionals);        // Concise.
+->prependSibling($sibling, ...$optionals); // Extended.
 
-->append($sibling, ...$optionals);
-->appendSibling($sibling, ...$optionals);
+->append($sibling, ...$optionals);         // Concise.
+->appendSibling($sibling, ...$optionals);  // Extended.
 
-->attr(...$arguments);
-->setAttribute(...$arguments);
+->attr(...$arguments);                     // Concise.
+->setAttribute(...$arguments);             // Extended.
 
-->text($text);
-->setText($text);
+->text($text);                             // Concise.
+->setText($text);                          // Extended.
 
 ->addText($text);
 
-->cdata($text);
-->setCdata($text);
+->cdata($text);                            // Concise.
+->setCdata($text);                         // Extended.
 
 ->addCdata($text);
 
 ->remove(...$query);
 
-->size();
-->length();
+->size();                                  // Concise.
+->length();                                // Extended.
 
 ->array();
 
 ->dom();
 
-->__toString();
-->xml($strip = false);
+->__toString();                            // Concise.
+->xml($strip = false);                     // Extended.
 
 ->html($strip = false);
 
