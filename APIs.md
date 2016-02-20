@@ -1,5 +1,3 @@
-# APIs
-
 ## Functions
 ```php
 function fluidxml($root?, array $options?);  // Concise syntax for: new FluidXml().
