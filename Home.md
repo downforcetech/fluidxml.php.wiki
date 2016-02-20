@@ -1,22 +1,26 @@
-#### Welcome to the FluidXML wiki.
+# Welcome to the FluidXML wiki.
 
-Let's start with a _10 minutes reading_ to **get started**:<br/>
+<p align="center">
+<img src="https://bytebucket.org/daniele_orlando/hosting/raw/master/Books_icon.png" alt="Book icon"/>
+</p>
+
+
 #### [Getting Started](https://github.com/servo-php/fluidxml/wiki/Getting-Started)
+Let's start with a _10 minutes reading_ to **get started**.
 
 * * *
 
-Take a look at the **APIs** to discover all the available<br/>
-manipulation operations:<br/>
 #### [APIs](https://github.com/servo-php/fluidxml/wiki/APIs)
+Take a look at the **APIs** to discover all the available manipulation operations
 
 * * *
 
-More advanced usages are available as **code examples**:<br/>
-#### [Examples][examples]
+#### [Examples][TOLINK]
+More advanced usages are available as **code examples**.
 
 * * *
 
-If you are really enterprising, look at the **test cases**:<br/>
-#### [Specs][specs]
+#### [Specs](https://github.com/servo-php/fluidxml/blob/master/specs/FluidXml.php)
+If you are really enterprising, take a look at the **test cases**.
 
 * * *
