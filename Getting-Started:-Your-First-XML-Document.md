@@ -1,5 +1,3 @@
-## Your First XML Document
-
 First of all, depending the method you have chosen to install FluidXML, you have two options to include the library.
 * If you have cloned the repository, copy the `source/FluidXml*` files in your PHP project and include it:
   ```php
