@@ -1,3 +1,7 @@
+<p align="center">
+    <img src="https://bitbucket.org/daniele_orlando/hosting/raw/master/Html_code.jpg" height="280px" alt="HTML code example"/>
+</p>
+
 FluidXML has been designed to give his best creating and manipulating XML documents.
 
 It's quite common to see inside PHP projects the generation of XML documents through<br/>
