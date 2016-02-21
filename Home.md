@@ -15,7 +15,7 @@ Take a look at the **APIs** to discover all the available manipulation operation
 
 * * *
 
-#### [Examples][TOLINK]
+#### [Examples](https://github.com/servo-php/fluidxml/blob/master/documents/Examples/)
 More advanced usages are available as **code examples**.
 
 * * *
