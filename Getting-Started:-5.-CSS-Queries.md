@@ -34,3 +34,7 @@ The supported CSS selectors are:
 
 > **Note**:<br/>
 > Remember that CSS selectors are translated internally to XPath and this operation adds some overhead. If you need **the best performances possible**, go with XPath.
+
+<p align="right">
+    <b><a href="https://github.com/servo-php/fluidxml/wiki/Getting-Started:-6.-Iterating-And-Filtering">6. Iterating And Filtering 〉</a></b>
+</p>
