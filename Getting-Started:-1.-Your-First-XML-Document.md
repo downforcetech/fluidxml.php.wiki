@@ -79,3 +79,5 @@ Our XML document now has a root node called `<book/>`.
 > ```php
 > $doc = FluidXml::new('book', [/* options */]);
 > ```
+
+#### [2. Adding Nodes 〉](https://github.com/servo-php/fluidxml/wiki/Getting-Started:-2.-Adding-Nodes)
