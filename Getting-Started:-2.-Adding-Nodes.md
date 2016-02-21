@@ -223,3 +223,7 @@ echo $food;
     </menu>
 </food>
 ```
+
+<p align="right">
+    <b><a href="https://github.com/servo-php/fluidxml/wiki/Getting-Started:-3.-Adding-XML-Fragments">3. Adding XML Fragments 〉</a></b>
+</p>
