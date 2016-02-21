@@ -69,3 +69,7 @@ $doc->add([ 'dom'    => $dom,
             'simple' => $simplexml,
             'file'   => fluidify('path/to/file.xml') ]);
 ```
+
+<p align="right">
+    <b><a href="https://github.com/servo-php/fluidxml/wiki/Getting-Started:-12.-Where-To-Go-Next">12. Where To Go Next 〉</a></b>
+</p>
