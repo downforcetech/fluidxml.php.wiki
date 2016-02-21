@@ -47,3 +47,7 @@ Another way to retrieve the DOMNode instances is using the `array()` method.
 ```php
 $nodes = $chapters->array();          // Returns an array of DOMNode instances.
 ```
+
+<p align="right">
+    <b><a href="https://github.com/servo-php/fluidxml/wiki/Getting-Started:-8.-Namespaces">8. Namespaces 〉</a></b>
+</p>
