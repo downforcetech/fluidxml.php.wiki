@@ -47,6 +47,46 @@ $xml = $book->query('//chapter')->xml();
 <chapter lang="en" last="">The Expanding Universe</chapter>
 ```
 
+#### HTML String:
+
+```php
+$html = $book->html();
+```
+
+The HTML export differs from the XML one for these aspects:
+- The HTML export has a `DOCTYPE` header, the XML export has an XML declaration;
+- The HTML export leaves not void tags — like `div` — open (`<div></div>`), the XML export use the void form for every empty tag.
+
+```xml
+<!DOCTYPE html>
+<book>
+  ...
+</book>
+```
+
+The DOCTYPE declaration can be removed from the output string too.
+
+```php
+$html = $book->html(true);
+```
+
+```xml
+<book>
+  ...
+</book>
+```
+
+As for `->xml()`, not only the entire document but even only specific nodes (with their content) can be exported.
+
+```php
+$html = $book->query('//chapter')->html();
+```
+
+```xml
+<chapter lang="en" first="">Ideas About The Universe</chapter>
+<chapter lang="en" last="">The Expanding Universe</chapter>
+```
+
 #### File:
 
 ```php
