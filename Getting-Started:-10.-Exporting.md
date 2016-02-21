@@ -74,3 +74,7 @@ $book->save('book.xml')
      ->query('//chapter')
      ->save('book_chapters.xml');
 ```
+
+<p align="right">
+    <b><a href="https://github.com/servo-php/fluidxml/wiki/Getting-Started:-11.-Importing">11. Importing 〉</a></b>
+</p>
