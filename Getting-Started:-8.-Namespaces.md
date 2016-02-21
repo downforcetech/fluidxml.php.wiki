@@ -63,3 +63,7 @@ That's it! Even XML namespaces can be easy and fun to use.
 >
 > `namespace()` accepts a variable number of `FluidNamespace` instances,<br/>
 > so that multiple namespaces can be registered in one method call.
+
+<p align="right">
+    <b><a href="https://github.com/servo-php/fluidxml/wiki/Getting-Started:-9.-Removing-Nodes">9. Removing Nodes 〉</a></b>
+</p>
