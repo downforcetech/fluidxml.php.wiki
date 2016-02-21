@@ -22,3 +22,7 @@ $food->query('/doc')->remove('egg');    // Removes all the eggs.
 > ```php
 > $food->remove('//fruit', '//pasta', '//pizza');
 > ```
+
+<p align="right">
+    <b><a href="https://github.com/servo-php/fluidxml/wiki/Getting-Started:-10.-Exporting">10. Exporting 〉</a></b>
+</p>
