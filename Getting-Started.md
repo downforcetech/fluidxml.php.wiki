@@ -1,5 +1,5 @@
 <p align="center">
-    <img src="https://bitbucket.org/daniele_orlando/hosting/raw/master/Html_code.jpg" height="280px" alt="HTML code example"/>
+    <img src="https://bitbucket.org/daniele_orlando/hosting/raw/master/Html_code.jpg" height="320px" alt="HTML code example"/>
 </p>
 
 FluidXML has been designed to give his best creating and manipulating XML documents.
