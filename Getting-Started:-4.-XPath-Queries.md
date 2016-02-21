@@ -47,5 +47,5 @@ Note that the query `./chapter` is a valid XPath query, but `chapter` is not; in
 > ```
 
 <p align="right">
-    <b><a href="https://github.com/servo-php/fluidxml/wiki/Getting-Started:-4.-XPath-Queries">4. XPath Queries 〉</a></b>
+    <b><a href="https://github.com/servo-php/fluidxml/wiki/Getting-Started:-5.-CSS-Queries">5. CSS Queries 〉</a></b>
 </p>
