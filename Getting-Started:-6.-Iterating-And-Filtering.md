@@ -81,3 +81,7 @@ A `false` return value informs `->filter()` to expunge that particular element f
 >         ->filter('filtereven')
 >            ->attr('even');
 > ```
+
+<p align="right">
+    <b><a href="https://github.com/servo-php/fluidxml/wiki/Getting-Started:-7.-Accessing-The-DOMNode">3. Accessing The DOMNode 〉</a></b>
+</p>
