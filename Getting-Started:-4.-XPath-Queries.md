@@ -45,3 +45,7 @@ Note that the query `./chapter` is a valid XPath query, but `chapter` is not; in
 > $book->query('//chapter', '//chapters','/book/title')
 >          ->attr('lang', 'en');
 > ```
+
+<p align="right">
+    <b><a href="https://github.com/servo-php/fluidxml/wiki/Getting-Started:-4.-XPath-Queries">4. XPath Queries 〉</a></b>
+</p>
