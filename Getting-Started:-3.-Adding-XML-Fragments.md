@@ -12,3 +12,7 @@ XML
 
 > **Pro Tip**:<br/>
 > The XML fragment doesn't need necessarily a root node, as in the example above.
+
+<p align="right">
+    <b><a href="https://github.com/servo-php/fluidxml/wiki/Getting-Started:-4.-XPath-Queries">4. XPath Queries 〉</a></b>
+</p>
