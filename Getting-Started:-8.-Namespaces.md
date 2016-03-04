@@ -64,6 +64,37 @@ That's it! Even XML namespaces can be easy and fun to use.
 > `namespace()` accepts a variable number of `FluidNamespace` instances,<br/>
 > so that multiple namespaces can be registered in one method call.
 
+An advanced approach consists in registering the namespaces on a specific node, for example the root of the document.
+It can be achieved using the internal DOM APIs.
+
+> Example showing how to set multiple namespaces on the root of the document.
+
+```php
+$googNs = fluidns('g',   'http://base.google.com/ns/1.0');
+$xslNs  = fluidns('xsl', 'http://www.w3.org/1999/XSL/Transform');
+
+$rss = fluidxml(null);  // A document without a root node.
+$rss->namespace($googNs, $xslNs); // Let's register the namespaces associated with our document.
+
+$root = $rss->addChild('rss', true); // Our document is with no root node, let's create one.
+
+$rootNode = $root[0]; // Accessing the node as array returns the DOMNode.
+                      // In this case $root[0] is the first and only associated DOMNode.
+                      // This allows us to access the DOMNode APIs.
+
+// Let's add the namespaces on the root node using the DOMNode setAttributeNS() interface.
+$rootNode->setAttributeNS('http://www.w3.org/2000/xmlns/', "xmlns:{$googNs->id()}", $googNs->uri());
+$rootNode->setAttributeNS('http://www.w3.org/2000/xmlns/', "xmlns:{$xslNs->id()}",  $xslNs->uri());
+
+// Done, the root node is filled with the namespaces declarations.
+// We can continue as usual.
+$rss->add('channel', true)
+       ->add('title', '...')
+       ->add('link', '...')
+       ->add('g:image', '...')
+       ->add('g:price', '...');
+``` 
+
 <p align="right">
     <b><a href="https://github.com/servo-php/fluidxml/wiki/Getting-Started:-9.-Removing-Nodes">9. Removing Nodes 〉</a></b>
 </p>
