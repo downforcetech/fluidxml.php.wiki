@@ -9,7 +9,7 @@ Open the `documents/Examples/` folder to start experimenting.
 
 Take a look at the [APIs][apis] to discover all the available manipulation operations and go to the [Wiki][wiki] for more reading.
 
-<img src="http://1.viki.io/d/1863c/8b75dc48c9.gif" width="128px" alt="Ninja"/>
+<img src="https://bitbucket.org/daniele_orlando/bithosting/raw/master/Ninja.gif" width="128px" alt="Ninja"/>
 
 Thanks and most important,
 #### Have Fun With XML!
