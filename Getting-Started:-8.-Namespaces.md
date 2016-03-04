@@ -73,14 +73,14 @@ It can be achieved using the internal DOM APIs.
 $googNs = fluidns('g',   'http://base.google.com/ns/1.0');
 $xslNs  = fluidns('xsl', 'http://www.w3.org/1999/XSL/Transform');
 
-$rss = fluidxml(null);  // A document without a root node.
-$rss->namespace($googNs, $xslNs); // Let's register the namespaces associated with our document.
+$rss = fluidxml(null);               // A document without a root node.
+$rss->namespace($googNs, $xslNs);    // Let's register the namespaces associated with our document.
 
 $root = $rss->addChild('rss', true); // Our document is with no root node, let's create one.
 
-$rootNode = $root[0]; // Accessing the node as array returns the DOMNode.
-                      // In this case $root[0] is the first and only associated DOMNode.
-                      // This allows us to access the DOMNode APIs.
+$rootNode = $root[0];                // Accessing the node as array returns the associated DOMNode.
+                                     // In this case $root[0] is the first and only associated DOMNode.
+// Now we can access the DOMNode APIs.
 
 // Let's add the namespaces on the root node using the DOMNode setAttributeNS() interface.
 $rootNode->setAttributeNS('http://www.w3.org/2000/xmlns/', "xmlns:{$googNs->id()}", $googNs->uri());
