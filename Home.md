@@ -1,7 +1,7 @@
 # Welcome to the FluidXML wiki.
 
 <p align="center">
-<img src="https://bytebucket.org/daniele_orlando/hosting/raw/master/Books_icon.png" alt="Book icon"/>
+<img src="https://bytebucket.org/daniele_orlando/bithosting/raw/master/Books_icon.png" alt="Book icon"/>
 </p>
 
 
