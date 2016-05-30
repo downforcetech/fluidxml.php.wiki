@@ -49,6 +49,13 @@ __construct($root?, array $options?);
 
 ->remove(...$query);
 
+->each(callable $fn);
+
+->filter(callable $fn);
+
+->times($times);
+->times($times, callable $fn);
+
 ->size();                                    // Concise.
 ->length();                                  // Extended.
 
