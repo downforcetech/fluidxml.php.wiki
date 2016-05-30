@@ -11,80 +11,102 @@ function fluidns($id, $uri, $mode?);         // Concise syntax for: new FluidNam
 ## FluidXml class
 ```php
 class FluidXml
+{
+    //  Static Methods  ////////////////////////////////////////////////////////
 
-::load($file);
+    ::load($file);
 
-::new($root?, array $options?);              // Alias of __construct(), requires PHP 7.
+    ::new($root?, array $options?);              // Alias of __construct(), requires PHP 7.
 
-__construct($root?, array $options?);
 
-->namespace(...$namespace);
+    //  Instance Methods  //////////////////////////////////////////////////////
 
-->namespaces();
+    __construct($root?, array $options?);
 
-->__invoke(...$query);                       // Concise syntax.
-->query(...$query);                          // Extended syntax.
+    //  Namespaces  ////////////////////////////////////////////////////////////
 
-->add($child, ...$optionals);                // Concise.
-->addChild($child, ...$optionals);           // Extended.
+    ->namespace(...$namespace);
 
-->prepend($sibling, ...$optionals);          // Concise.
-->prependSibling($sibling, ...$optionals);   // Extended.
+    ->namespaces();
 
-->append($sibling, ...$optionals);           // Concise.
-->appendSibling($sibling, ...$optionals);    // Extended.
+    //  Querying  //////////////////////////////////////////////////////////////
 
-->attr(...$arguments);                       // Concise.
-->setAttribute(...$arguments);               // Extended.
+    ->__invoke(...$query);                       // Concise syntax.
+    ->query(...$query);                          // Extended syntax.
 
-->text($text);                               // Concise.
-->setText($text);                            // Extended.
+    //  Manipulation  //////////////////////////////////////////////////////////
 
-->addText($text);
+    ->add($child, ...$optionals);                // Concise.
+    ->addChild($child, ...$optionals);           // Extended.
 
-->cdata($text);                              // Concise.
-->setCdata($text);                           // Extended.
+    ->prepend($sibling, ...$optionals);          // Concise.
+    ->prependSibling($sibling, ...$optionals);   // Extended.
 
-->addCdata($text);
+    ->append($sibling, ...$optionals);           // Concise.
+    ->appendSibling($sibling, ...$optionals);    // Extended.
 
-->remove(...$query);
+    ->attr(...$arguments);                       // Concise.
+    ->setAttribute(...$arguments);               // Extended.
 
-->each(callable $fn);
+    ->text($text);                               // Concise.
+    ->setText($text);                            // Extended.
 
-->filter(callable $fn);
+    ->addText($text);
 
-->times($times);
-->times($times, callable $fn);
+    ->cdata($text);                              // Concise.
+    ->setCdata($text);                           // Extended.
 
-->size();                                    // Concise.
-->length();                                  // Extended.
+    ->addCdata($text);
 
-->array();
+    ->comment($text);                            // Concise.
+    ->setComment($text);                         // Extended.
 
-->dom();
+    ->addComment($text);
 
-->__toString();                              // Concise.
-->xml($strip = false);                       // Extended.
+    ->remove(...$query);
 
-->html($strip = false);
+    //  Iteration  /////////////////////////////////////////////////////////////
 
-->save($file, $strip = false);
+    ->each(callable $fn);
+
+    ->filter(callable $fn);
+
+    ->times($times);
+    ->times($times, callable $fn);
+
+    ->size();                                    // Concise.
+    ->length();                                  // Extended.
+
+    //  Export  ////////////////////////////////////////////////////////////////
+
+    ->array();
+
+    ->dom();
+
+    ->__toString();                              // Concise.
+    ->xml($strip = false);                       // Extended.
+
+    ->html($strip = false);
+
+    ->save($file, $strip = false);
+}
 ```
 
 
 ## FluidNamespace class
 ```php
 class FluidNamespace
+{
+    __construct($id, $uri, $mode?);
 
-__construct($id, $uri, $mode?);
+    ->id();
 
-->id();
+    ->uri();
 
-->uri();
+    ->mode();
 
-->mode();
-
-->querify($xpath);
+    ->querify($xpath);
+}
 ```
 
 - - -
