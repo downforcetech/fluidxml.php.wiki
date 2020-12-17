@@ -4,14 +4,14 @@ XPath is very powerful but CSS Selectors are more concise sometimes.
 > ```php
 > $eggs   = $food('egg');
 > $fruits = $food('fruit[price="expensive"');
-```
+> ```
+
 > Extended syntax
 > ```php
 > $eggs   = $food->query('egg');
 > $fruits = $food->query('fruit[price="expensive"]');
-```
+> ```
 
-  
 > **Pro Tip**:<br/>
 > Like for XPath, `query()` supports a variable number of CSS queries.
 > In addition, XPaths and CSS Selectors can be mixed in the same query.
