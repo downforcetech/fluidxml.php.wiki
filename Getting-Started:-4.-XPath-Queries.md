@@ -4,12 +4,13 @@ The possibility to execute XPath queries easily is another feature of FluidXML.
 > ```php
 > $eggs   = $food('//egg');
 > $fruits = $food('//fruit[@price="expensive"]');
+
 > ```
 > Extended syntax
 > ```php
 > $eggs   = $food->query('//egg');
 > $fruits = $food->query('//fruit[@price="expensive"]');
-```
+> ```
 
 ```php
 echo "We have {$eggs->size()} eggs and {$fruits->size()} expensive fruit.\n";
@@ -26,6 +27,7 @@ Chaining queries together with the usage of relative XPath queries gives an imme
 >      ->query('../title')
 >          ->attr('lang', 'en');
 > ```
+
 > Extended syntax
 > ```php
 > $book->query('//chapter')
