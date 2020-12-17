@@ -5,7 +5,6 @@ XPath is very powerful but CSS Selectors are more concise sometimes.
 > $eggs   = $food('egg');
 > $fruits = $food('fruit[price="expensive"');
 > ```
-
 > Extended syntax
 > ```php
 > $eggs   = $food->query('egg');
