@@ -26,6 +26,26 @@ $book->query('//chapter')
 >         ->each('setattr');
 > ```
 
+#### `->map()`
+maps the current context (after a query or an add/append/prepend operation).
+
+```php
+$results = $book->query('//chapter')->map(function($i, $domnode) {
+    return $domnode->getAttribute('id');
+});
+```
+
+> **ProTip**:<br/>
+> Any valid callable is accepted, not only closures.
+> ```php
+> function mapNode($ctx, $i, $domnode)
+> {
+>     return $domnode->getAttribute('id');
+> }
+> 
+> $results = $book->query('//chapter')->map('mapNode');
+> ```
+
 #### `->times($n)`
 repeats the following method call `$n` times.
 
