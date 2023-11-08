@@ -71,6 +71,8 @@ class FluidXml
 
     ->filter(callable $fn);
 
+    ->map(callable $fn);
+
     ->times($times);
     ->times($times, callable $fn);
 
